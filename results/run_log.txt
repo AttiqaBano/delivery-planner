@@ -1,0 +1,90 @@
+== A1 shortest paths ==
+  V=   400  dijkstra           0.009s
+  V=   400  dijkstra_full      0.009s
+  V=   400  astar              0.102s
+  V=   400  bellman_ford       0.059s
+  V=   400  floyd_warshall     0.118s
+  V=   900  dijkstra           0.027s
+  V=   900  dijkstra_full      0.026s
+  V=   900  astar              0.375s
+  V=   900  bellman_ford       0.252s
+  V=   900  floyd_warshall     1.336s
+  V=  1600  dijkstra           0.054s
+  V=  1600  dijkstra_full      0.045s
+  V=  1600  astar              0.655s
+  V=  1600  bellman_ford       0.663s
+  V=  1600  floyd_warshall     7.451s
+  V=  2500  dijkstra           0.102s
+  V=  2500  dijkstra_full      0.091s
+  V=  2500  astar              0.976s
+  V=  2500  floyd_warshall    47.053s
+  V=  4900  dijkstra           0.168s
+  V=  4900  dijkstra_full      0.182s
+  V= 10000  dijkstra           0.442s
+  V= 10000  dijkstra_full      0.441s
+  wrote /home/claude/delivery-planner/experiments/../results/A1_sp_vs_city_size.csv
+  wrote /home/claude/delivery-planner/experiments/../results/A1_sp_vs_city_size.png
+  k=  26  dijkstra          0.040s
+  k=  26  dijkstra_full     0.044s
+  k=  51  dijkstra          0.103s
+  k=  51  dijkstra_full     0.077s
+  k= 101  dijkstra          0.178s
+  k= 101  dijkstra_full     0.218s
+  k= 201  dijkstra          0.336s
+  k= 201  dijkstra_full     0.260s
+  k= 401  dijkstra          0.606s
+  k= 401  dijkstra_full     0.563s
+  wrote /home/claude/delivery-planner/experiments/../results/A1_sp_vs_k.csv
+  wrote /home/claude/delivery-planner/experiments/../results/A1_sp_vs_k.png
+== A2 admission ==
+  n=   18  DP 0.0000s  greedy 0.00001s  greedy loses 0.00% value
+  n=   50  DP 0.0002s  greedy 0.00002s  greedy loses 0.00% value
+  n=  100  DP 0.0004s  greedy 0.00005s  greedy loses 0.00% value
+  n=  200  DP 0.0009s  greedy 0.00010s  greedy loses 0.00% value
+  n=  500  DP 0.0026s  greedy 0.00017s  greedy loses 0.00% value
+  n= 1000  DP 0.0082s  greedy 0.00034s  greedy loses 0.00% value
+  n= 2000  DP 0.0319s  greedy 0.00075s  greedy loses 0.00% value
+  wrote /home/claude/delivery-planner/experiments/../results/A2_admission.csv
+  wrote /home/claude/delivery-planner/experiments/../results/A2_admission_time.png
+  W=  433  DP 0.0004s
+  W=  867  DP 0.0009s
+  W= 1735  DP 0.0014s
+  W= 2603  DP 0.0019s
+  W= 3341  DP 0.0023s
+  wrote /home/claude/delivery-planner/experiments/../results/A2_admission_vs_W.csv
+  overload 1.1: mean loss 0.0%, worst 0.0%, 0/30 instances sub-optimal
+  overload 1.3: mean loss 0.0%, worst 0.0%, 0/30 instances sub-optimal
+  overload 1.6: mean loss 0.0%, worst 0.0%, 0/30 instances sub-optimal
+  overload 2.0: mean loss 0.0076%, worst 0.117%, 2/30 instances sub-optimal
+  overload 3.0: mean loss 0.0121%, worst 0.134%, 3/30 instances sub-optimal
+  overload 5.0: mean loss 0.1455%, worst 1.639%, 6/30 instances sub-optimal
+  wrote /home/claude/delivery-planner/experiments/../results/A2_greedy_gap_vs_overload.csv
+  wrote /home/claude/delivery-planner/experiments/../results/A2_admission_gap.png
+  adversarial case: DP value 6, greedy value 4
+== A3 assignment ==
+  n= 100 K= 4 sweep             MST    190.8  maxMST   71.7  loadSD  13.60  unplaced  0.0     0.06 ms
+  n= 100 K= 4 sweep_unbalanced  MST    191.6  maxMST   72.6  loadSD  29.22  unplaced  0.0     0.06 ms
+  n= 100 K= 4 nearest_seed      MST    219.4  maxMST   73.4  loadSD  25.68  unplaced  0.0     0.15 ms
+  n= 100 K= 4 ffd               MST    298.6  maxMST   94.9  loadSD  36.59  unplaced  0.0     0.03 ms
+  n= 200 K= 8 sweep             MST    313.1  maxMST   64.1  loadSD  19.27  unplaced  0.0     0.12 ms
+  n= 200 K= 8 sweep_unbalanced  MST    307.8  maxMST   70.4  loadSD  41.13  unplaced  0.0     0.12 ms
+  n= 200 K= 8 nearest_seed      MST    393.5  maxMST   75.5  loadSD  32.32  unplaced  0.0     0.39 ms
+  n= 200 K= 8 ffd               MST    562.2  maxMST  135.8  loadSD  43.82  unplaced  0.0     0.09 ms
+  n= 400 K=16 sweep             MST    512.8  maxMST   58.6  loadSD  30.15  unplaced  0.0     0.68 ms
+  n= 400 K=16 sweep_unbalanced  MST    500.3  maxMST   60.4  loadSD  43.67  unplaced  0.0     0.26 ms
+  n= 400 K=16 nearest_seed      MST    710.5  maxMST   86.5  loadSD  35.62  unplaced  0.0     1.93 ms
+  n= 400 K=16 ffd               MST   1116.5  maxMST  141.2  loadSD  46.66  unplaced  0.0     0.27 ms
+  n= 800 K=32 sweep             MST    882.3  maxMST   52.8  loadSD  29.73  unplaced  0.0     0.56 ms
+  n= 800 K=32 sweep_unbalanced  MST    851.7  maxMST   52.1  loadSD  42.21  unplaced  0.0     0.52 ms
+  n= 800 K=32 nearest_seed      MST   1249.1  maxMST   85.7  loadSD  37.50  unplaced  0.0     5.61 ms
+  n= 800 K=32 ffd               MST   2242.2  maxMST  167.6  loadSD  47.30  unplaced  0.0     0.79 ms
+  wrote /home/claude/delivery-planner/experiments/../results/A3_assignment.csv
+  wrote /home/claude/delivery-planner/experiments/../results/A3_assignment_cost.png
+  wrote /home/claude/delivery-planner/experiments/../results/A3_assignment_balance.png
+== A4 Part A timing ==
+   {'V': 900, 'E': 1663, 'orders': 50, 'vehicles': 3, 'demand_kg': 139, 'fleet_kg': 300, 'served': 50, 'rejected': 0, 'critical_rejected': 0, 'admission_s': 0.0, 'matrix_s': 0.0285, 'assignment_s': 0.0001, 'partA_total_s': 0.0286}
+   {'V': 2500, 'E': 4675, 'orders': 200, 'vehicles': 8, 'demand_kg': 826, 'fleet_kg': 800, 'served': 193, 'rejected': 7, 'critical_rejected': 0, 'admission_s': 0.0007, 'matrix_s': 0.3338, 'assignment_s': 0.0003, 'partA_total_s': 0.3349}
+   {'V': 4900, 'E': 9213, 'orders': 300, 'vehicles': 12, 'demand_kg': 1278, 'fleet_kg': 1200, 'served': 286, 'rejected': 14, 'critical_rejected': 0, 'admission_s': 0.0017, 'matrix_s': 0.9746, 'assignment_s': 0.0004, 'partA_total_s': 0.9767}
+   {'V': 10000, 'E': 18870, 'orders': 500, 'vehicles': 20, 'demand_kg': 2159, 'fleet_kg': 2000, 'served': 478, 'rejected': 22, 'critical_rejected': 0, 'admission_s': 0.0035, 'matrix_s': 4.4847, 'assignment_s': 0.0007, 'partA_total_s': 4.4889}
+  wrote /home/claude/delivery-planner/experiments/../results/A4_pipeline_timing.csv
+  wrote /home/claude/delivery-planner/experiments/../results/A4_pipeline_timing.png

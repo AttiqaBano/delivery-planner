@@ -1,0 +1,2449 @@
+{
+  "summary": {
+    "orders_total": 200,
+    "orders_served": 189,
+    "orders_rejected": 11,
+    "rejected_by_reason": {
+      "not_admitted": 11
+    },
+    "critical_rejected": 0,
+    "value_served": 366,
+    "total_travel_min": 1385.0,
+    "total_lateness_min": 0.0,
+    "late_deliveries": 0,
+    "max_finish_min": 441.0,
+    "total_overtime_min": 0.0,
+    "load_std_kg": 4.54,
+    "timings_s": {
+      "reachability": 0.0056,
+      "admission": 0.0037,
+      "distance_matrix": 0.5882,
+      "assignment": 0.7472,
+      "routing": 0.0001,
+      "total": 1.3448
+    }
+  },
+  "reasons_legend": {
+    "unreachable": "no road connects the customer to the depot",
+    "not_admitted": "fleet capacity full - lower priority/value than the admitted orders",
+    "no_van_room": "fits the fleet in total, but no single van had room left"
+  },
+  "vehicles": [
+    {
+      "vehicle": 0,
+      "capacity_kg": 100.0,
+      "load_kg": 83.88,
+      "stops": [
+        {
+          "order_id": 148,
+          "node": 992,
+          "weight_kg": 1.22,
+          "priority": 1,
+          "window": [
+            6.7,
+            220.2
+          ],
+          "arrival_min": 17.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 29,
+          "node": 1144,
+          "weight_kg": 4.15,
+          "priority": 1,
+          "window": [
+            24.9,
+            260.0
+          ],
+          "arrival_min": 25.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 124,
+          "node": 836,
+          "weight_kg": 5.44,
+          "priority": 1,
+          "window": [
+            29.5,
+            217.7
+          ],
+          "arrival_min": 34.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 117,
+          "node": 990,
+          "weight_kg": 4.76,
+          "priority": 1,
+          "window": [
+            41.0,
+            266.9
+          ],
+          "arrival_min": 41.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 111,
+          "node": 1044,
+          "weight_kg": 1.22,
+          "priority": 1,
+          "window": [
+            66.0,
+            236.6
+          ],
+          "arrival_min": 66.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 76,
+          "node": 108,
+          "weight_kg": 1.58,
+          "priority": 2,
+          "window": [
+            68.3,
+            140.7
+          ],
+          "arrival_min": 88.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 74,
+          "node": 445,
+          "weight_kg": 5.51,
+          "priority": 3,
+          "window": [
+            70.6,
+            120.0
+          ],
+          "arrival_min": 105.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 77,
+          "node": 1142,
+          "weight_kg": 1.97,
+          "priority": 1,
+          "window": [
+            78.6,
+            241.9
+          ],
+          "arrival_min": 116.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 82,
+          "node": 141,
+          "weight_kg": 5.24,
+          "priority": 2,
+          "window": [
+            124.8,
+            236.8
+          ],
+          "arrival_min": 128.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 99,
+          "node": 430,
+          "weight_kg": 15.34,
+          "priority": 2,
+          "window": [
+            137.1,
+            252.0
+          ],
+          "arrival_min": 137.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 51,
+          "node": 1143,
+          "weight_kg": 5.44,
+          "priority": 1,
+          "window": [
+            141.1,
+            375.5
+          ],
+          "arrival_min": 150.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 169,
+          "node": 839,
+          "weight_kg": 1.62,
+          "priority": 1,
+          "window": [
+            144.9,
+            280.2
+          ],
+          "arrival_min": 157.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 159,
+          "node": 642,
+          "weight_kg": 2.59,
+          "priority": 1,
+          "window": [
+            154.2,
+            365.4
+          ],
+          "arrival_min": 163.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 61,
+          "node": 1038,
+          "weight_kg": 3.84,
+          "priority": 1,
+          "window": [
+            160.2,
+            400.1
+          ],
+          "arrival_min": 173.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 156,
+          "node": 1087,
+          "weight_kg": 1.79,
+          "priority": 1,
+          "window": [
+            168.8,
+            324.2
+          ],
+          "arrival_min": 179.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 73,
+          "node": 791,
+          "weight_kg": 1.8,
+          "priority": 1,
+          "window": [
+            173.5,
+            326.0
+          ],
+          "arrival_min": 187.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 102,
+          "node": 790,
+          "weight_kg": 4.44,
+          "priority": 1,
+          "window": [
+            193.7,
+            378.9
+          ],
+          "arrival_min": 193.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 58,
+          "node": 311,
+          "weight_kg": 2.76,
+          "priority": 1,
+          "window": [
+            196.4,
+            339.5
+          ],
+          "arrival_min": 210.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 96,
+          "node": 888,
+          "weight_kg": 4.62,
+          "priority": 1,
+          "window": [
+            209.5,
+            339.2
+          ],
+          "arrival_min": 229.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 118,
+          "node": 488,
+          "weight_kg": 1.11,
+          "priority": 2,
+          "window": [
+            209.9,
+            288.4
+          ],
+          "arrival_min": 237.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 127,
+          "node": 737,
+          "weight_kg": 0.95,
+          "priority": 3,
+          "window": [
+            275.9,
+            330.9
+          ],
+          "arrival_min": 275.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 66,
+          "node": 837,
+          "weight_kg": 3.07,
+          "priority": 2,
+          "window": [
+            287.2,
+            396.6
+          ],
+          "arrival_min": 287.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 54,
+          "node": 391,
+          "weight_kg": 1.8,
+          "priority": 2,
+          "window": [
+            337.1,
+            452.5
+          ],
+          "arrival_min": 337.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 24,
+          "node": 1091,
+          "weight_kg": 1.62,
+          "priority": 3,
+          "window": [
+            420.4,
+            451.1
+          ],
+          "arrival_min": 420.4,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 178.5,
+      "finish_min": 441.0,
+      "overtime_min": 0.0
+    },
+    {
+      "vehicle": 1,
+      "capacity_kg": 100.0,
+      "load_kg": 90.74,
+      "stops": [
+        {
+          "order_id": 86,
+          "node": 1493,
+          "weight_kg": 3.03,
+          "priority": 1,
+          "window": [
+            12.0,
+            243.3
+          ],
+          "arrival_min": 21.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 103,
+          "node": 1032,
+          "weight_kg": 2.58,
+          "priority": 1,
+          "window": [
+            23.0,
+            186.4
+          ],
+          "arrival_min": 34.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 20,
+          "node": 1239,
+          "weight_kg": 3.95,
+          "priority": 3,
+          "window": [
+            39.3,
+            81.5
+          ],
+          "arrival_min": 44.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 199,
+          "node": 1795,
+          "weight_kg": 6.13,
+          "priority": 1,
+          "window": [
+            42.5,
+            177.4
+          ],
+          "arrival_min": 54.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 116,
+          "node": 1239,
+          "weight_kg": 0.54,
+          "priority": 1,
+          "window": [
+            47.5,
+            200.2
+          ],
+          "arrival_min": 65.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 109,
+          "node": 1293,
+          "weight_kg": 3.84,
+          "priority": 1,
+          "window": [
+            48.6,
+            220.8
+          ],
+          "arrival_min": 70.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 186,
+          "node": 1793,
+          "weight_kg": 2.64,
+          "priority": 2,
+          "window": [
+            56.6,
+            145.9
+          ],
+          "arrival_min": 79.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 185,
+          "node": 1644,
+          "weight_kg": 4.04,
+          "priority": 1,
+          "window": [
+            106.5,
+            328.0
+          ],
+          "arrival_min": 106.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 0,
+          "node": 1338,
+          "weight_kg": 1.88,
+          "priority": 2,
+          "window": [
+            110.7,
+            180.0
+          ],
+          "arrival_min": 117.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 168,
+          "node": 1642,
+          "weight_kg": 1.36,
+          "priority": 1,
+          "window": [
+            111.4,
+            298.6
+          ],
+          "arrival_min": 125.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 6,
+          "node": 1590,
+          "weight_kg": 5.82,
+          "priority": 1,
+          "window": [
+            113.2,
+            233.4
+          ],
+          "arrival_min": 131.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 53,
+          "node": 1487,
+          "weight_kg": 2.13,
+          "priority": 1,
+          "window": [
+            116.3,
+            338.8
+          ],
+          "arrival_min": 137.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 143,
+          "node": 1594,
+          "weight_kg": 1.38,
+          "priority": 1,
+          "window": [
+            116.8,
+            293.6
+          ],
+          "arrival_min": 145.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 43,
+          "node": 733,
+          "weight_kg": 1.83,
+          "priority": 1,
+          "window": [
+            127.5,
+            263.0
+          ],
+          "arrival_min": 160.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 60,
+          "node": 1035,
+          "weight_kg": 1.08,
+          "priority": 1,
+          "window": [
+            159.7,
+            300.8
+          ],
+          "arrival_min": 168.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 129,
+          "node": 1186,
+          "weight_kg": 1.56,
+          "priority": 2,
+          "window": [
+            166.1,
+            242.0
+          ],
+          "arrival_min": 174.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 47,
+          "node": 1846,
+          "weight_kg": 4.4,
+          "priority": 1,
+          "window": [
+            180.5,
+            361.6
+          ],
+          "arrival_min": 185.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 113,
+          "node": 932,
+          "weight_kg": 3.05,
+          "priority": 1,
+          "window": [
+            182.1,
+            353.5
+          ],
+          "arrival_min": 201.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 2,
+          "node": 1591,
+          "weight_kg": 2.22,
+          "priority": 1,
+          "window": [
+            207.5,
+            349.7
+          ],
+          "arrival_min": 213.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 64,
+          "node": 1543,
+          "weight_kg": 2.74,
+          "priority": 2,
+          "window": [
+            210.5,
+            276.2
+          ],
+          "arrival_min": 219.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 183,
+          "node": 1643,
+          "weight_kg": 1.31,
+          "priority": 2,
+          "window": [
+            238.6,
+            354.2
+          ],
+          "arrival_min": 238.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 17,
+          "node": 521,
+          "weight_kg": 1.4,
+          "priority": 2,
+          "window": [
+            241.8,
+            337.4
+          ],
+          "arrival_min": 259.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 36,
+          "node": 1445,
+          "weight_kg": 9.88,
+          "priority": 2,
+          "window": [
+            267.1,
+            383.5
+          ],
+          "arrival_min": 278.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 190,
+          "node": 1491,
+          "weight_kg": 3.89,
+          "priority": 1,
+          "window": [
+            272.8,
+            443.3
+          ],
+          "arrival_min": 284.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 138,
+          "node": 1184,
+          "weight_kg": 11.85,
+          "priority": 3,
+          "window": [
+            312.7,
+            361.2
+          ],
+          "arrival_min": 312.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 142,
+          "node": 1744,
+          "weight_kg": 2.75,
+          "priority": 2,
+          "window": [
+            314.2,
+            431.9
+          ],
+          "arrival_min": 323.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 50,
+          "node": 1798,
+          "weight_kg": 3.46,
+          "priority": 2,
+          "window": [
+            348.6,
+            425.7
+          ],
+          "arrival_min": 348.6,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 196.4,
+      "finish_min": 375.0,
+      "overtime_min": 0.0
+    },
+    {
+      "vehicle": 2,
+      "capacity_kg": 100.0,
+      "load_kg": 90.91,
+      "stops": [
+        {
+          "order_id": 188,
+          "node": 1691,
+          "weight_kg": 3.61,
+          "priority": 1,
+          "window": [
+            4.1,
+            168.9
+          ],
+          "arrival_min": 21.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 9,
+          "node": 1838,
+          "weight_kg": 5.15,
+          "priority": 2,
+          "window": [
+            12.5,
+            73.1
+          ],
+          "arrival_min": 26.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 3,
+          "node": 1942,
+          "weight_kg": 4.27,
+          "priority": 1,
+          "window": [
+            13.8,
+            138.1
+          ],
+          "arrival_min": 32.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 68,
+          "node": 1734,
+          "weight_kg": 0.52,
+          "priority": 2,
+          "window": [
+            30.5,
+            135.6
+          ],
+          "arrival_min": 40.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 4,
+          "node": 1841,
+          "weight_kg": 1.54,
+          "priority": 1,
+          "window": [
+            31.0,
+            213.0
+          ],
+          "arrival_min": 46.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 90,
+          "node": 1991,
+          "weight_kg": 0.6,
+          "priority": 1,
+          "window": [
+            42.1,
+            277.9
+          ],
+          "arrival_min": 51.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 171,
+          "node": 2243,
+          "weight_kg": 5.68,
+          "priority": 3,
+          "window": [
+            62.9,
+            118.3
+          ],
+          "arrival_min": 62.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 155,
+          "node": 972,
+          "weight_kg": 1.16,
+          "priority": 1,
+          "window": [
+            73.0,
+            295.8
+          ],
+          "arrival_min": 84.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 83,
+          "node": 2091,
+          "weight_kg": 7.66,
+          "priority": 1,
+          "window": [
+            75.3,
+            306.5
+          ],
+          "arrival_min": 102.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 144,
+          "node": 2090,
+          "weight_kg": 4.16,
+          "priority": 1,
+          "window": [
+            88.6,
+            254.5
+          ],
+          "arrival_min": 106.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 119,
+          "node": 1741,
+          "weight_kg": 2.5,
+          "priority": 1,
+          "window": [
+            110.3,
+            324.2
+          ],
+          "arrival_min": 114.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 136,
+          "node": 1531,
+          "weight_kg": 3.54,
+          "priority": 1,
+          "window": [
+            116.5,
+            284.7
+          ],
+          "arrival_min": 123.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 39,
+          "node": 1789,
+          "weight_kg": 6.64,
+          "priority": 1,
+          "window": [
+            120.7,
+            279.3
+          ],
+          "arrival_min": 130.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 94,
+          "node": 1941,
+          "weight_kg": 1.81,
+          "priority": 1,
+          "window": [
+            136.1,
+            301.3
+          ],
+          "arrival_min": 136.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 140,
+          "node": 1742,
+          "weight_kg": 4.97,
+          "priority": 1,
+          "window": [
+            153.6,
+            308.1
+          ],
+          "arrival_min": 153.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 110,
+          "node": 2194,
+          "weight_kg": 1.58,
+          "priority": 2,
+          "window": [
+            161.1,
+            252.2
+          ],
+          "arrival_min": 162.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 28,
+          "node": 1688,
+          "weight_kg": 3.55,
+          "priority": 2,
+          "window": [
+            182.1,
+            253.3
+          ],
+          "arrival_min": 182.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 87,
+          "node": 1889,
+          "weight_kg": 2.46,
+          "priority": 1,
+          "window": [
+            184.1,
+            373.5
+          ],
+          "arrival_min": 187.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 57,
+          "node": 1742,
+          "weight_kg": 3.16,
+          "priority": 1,
+          "window": [
+            189.2,
+            404.9
+          ],
+          "arrival_min": 194.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 69,
+          "node": 1785,
+          "weight_kg": 7.5,
+          "priority": 1,
+          "window": [
+            191.0,
+            358.8
+          ],
+          "arrival_min": 200.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 163,
+          "node": 2089,
+          "weight_kg": 2.95,
+          "priority": 1,
+          "window": [
+            205.2,
+            345.3
+          ],
+          "arrival_min": 207.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 100,
+          "node": 1179,
+          "weight_kg": 6.91,
+          "priority": 1,
+          "window": [
+            291.9,
+            449.2
+          ],
+          "arrival_min": 291.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 147,
+          "node": 2141,
+          "weight_kg": 6.68,
+          "priority": 3,
+          "window": [
+            301.4,
+            357.4
+          ],
+          "arrival_min": 306.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 31,
+          "node": 1892,
+          "weight_kg": 1.38,
+          "priority": 2,
+          "window": [
+            310.3,
+            403.4
+          ],
+          "arrival_min": 314.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 95,
+          "node": 2095,
+          "weight_kg": 0.93,
+          "priority": 2,
+          "window": [
+            359.4,
+            440.0
+          ],
+          "arrival_min": 359.4,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 173.7,
+      "finish_min": 387.4,
+      "overtime_min": 0.0
+    },
+    {
+      "vehicle": 3,
+      "capacity_kg": 100.0,
+      "load_kg": 94.01,
+      "stops": [
+        {
+          "order_id": 88,
+          "node": 2289,
+          "weight_kg": 2.79,
+          "priority": 1,
+          "window": [
+            1.3,
+            223.6
+          ],
+          "arrival_min": 23.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 172,
+          "node": 607,
+          "weight_kg": 5.61,
+          "priority": 1,
+          "window": [
+            3.7,
+            132.3
+          ],
+          "arrival_min": 50.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 151,
+          "node": 1986,
+          "weight_kg": 3.67,
+          "priority": 1,
+          "window": [
+            27.0,
+            186.9
+          ],
+          "arrival_min": 74.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 27,
+          "node": 2236,
+          "weight_kg": 4.35,
+          "priority": 1,
+          "window": [
+            29.6,
+            190.3
+          ],
+          "arrival_min": 79.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 134,
+          "node": 764,
+          "weight_kg": 1.41,
+          "priority": 1,
+          "window": [
+            60.9,
+            192.6
+          ],
+          "arrival_min": 102.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 135,
+          "node": 2037,
+          "weight_kg": 4.99,
+          "priority": 1,
+          "window": [
+            63.3,
+            292.3
+          ],
+          "arrival_min": 122.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 174,
+          "node": 1783,
+          "weight_kg": 1.42,
+          "priority": 1,
+          "window": [
+            68.2,
+            224.2
+          ],
+          "arrival_min": 128.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 93,
+          "node": 2185,
+          "weight_kg": 4.59,
+          "priority": 1,
+          "window": [
+            109.0,
+            333.9
+          ],
+          "arrival_min": 134.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 44,
+          "node": 2188,
+          "weight_kg": 1.49,
+          "priority": 1,
+          "window": [
+            134.6,
+            309.9
+          ],
+          "arrival_min": 140.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 121,
+          "node": 1828,
+          "weight_kg": 16.41,
+          "priority": 2,
+          "window": [
+            138.0,
+            224.3
+          ],
+          "arrival_min": 153.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 45,
+          "node": 1783,
+          "weight_kg": 0.98,
+          "priority": 2,
+          "window": [
+            157.0,
+            267.8
+          ],
+          "arrival_min": 159.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 195,
+          "node": 1572,
+          "weight_kg": 3.68,
+          "priority": 1,
+          "window": [
+            202.6,
+            425.8
+          ],
+          "arrival_min": 202.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 85,
+          "node": 1937,
+          "weight_kg": 13.35,
+          "priority": 2,
+          "window": [
+            211.9,
+            295.3
+          ],
+          "arrival_min": 216.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 106,
+          "node": 2037,
+          "weight_kg": 2.24,
+          "priority": 2,
+          "window": [
+            216.1,
+            330.9
+          ],
+          "arrival_min": 221.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 32,
+          "node": 2288,
+          "weight_kg": 2.13,
+          "priority": 2,
+          "window": [
+            228.1,
+            297.7
+          ],
+          "arrival_min": 228.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 30,
+          "node": 2039,
+          "weight_kg": 2.78,
+          "priority": 1,
+          "window": [
+            230.7,
+            455.9
+          ],
+          "arrival_min": 234.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 173,
+          "node": 2133,
+          "weight_kg": 5.71,
+          "priority": 1,
+          "window": [
+            233.4,
+            371.4
+          ],
+          "arrival_min": 242.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 19,
+          "node": 714,
+          "weight_kg": 4.37,
+          "priority": 1,
+          "window": [
+            248.7,
+            455.8
+          ],
+          "arrival_min": 264.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 79,
+          "node": 609,
+          "weight_kg": 1.28,
+          "priority": 1,
+          "window": [
+            248.7,
+            459.2
+          ],
+          "arrival_min": 271.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 191,
+          "node": 2087,
+          "weight_kg": 7.19,
+          "priority": 1,
+          "window": [
+            284.2,
+            438.3
+          ],
+          "arrival_min": 294.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 164,
+          "node": 1887,
+          "weight_kg": 3.57,
+          "priority": 2,
+          "window": [
+            314.4,
+            404.4
+          ],
+          "arrival_min": 314.4,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 220.1,
+      "finish_min": 342.0,
+      "overtime_min": 0.0
+    },
+    {
+      "vehicle": 4,
+      "capacity_kg": 100.0,
+      "load_kg": 85.68,
+      "stops": [
+        {
+          "order_id": 146,
+          "node": 1865,
+          "weight_kg": 2.16,
+          "priority": 1,
+          "window": [
+            10.3,
+            136.9
+          ],
+          "arrival_min": 13.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 105,
+          "node": 957,
+          "weight_kg": 5.38,
+          "priority": 1,
+          "window": [
+            11.2,
+            243.5
+          ],
+          "arrival_min": 26.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 162,
+          "node": 1368,
+          "weight_kg": 0.88,
+          "priority": 3,
+          "window": [
+            13.1,
+            65.1
+          ],
+          "arrival_min": 36.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 112,
+          "node": 2022,
+          "weight_kg": 4.19,
+          "priority": 1,
+          "window": [
+            17.1,
+            193.4
+          ],
+          "arrival_min": 48.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 80,
+          "node": 2461,
+          "weight_kg": 5.05,
+          "priority": 1,
+          "window": [
+            38.5,
+            272.4
+          ],
+          "arrival_min": 60.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 104,
+          "node": 1309,
+          "weight_kg": 1.6,
+          "priority": 1,
+          "window": [
+            54.9,
+            248.3
+          ],
+          "arrival_min": 74.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 125,
+          "node": 1763,
+          "weight_kg": 6.05,
+          "priority": 1,
+          "window": [
+            69.4,
+            308.7
+          ],
+          "arrival_min": 84.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 120,
+          "node": 1980,
+          "weight_kg": 2.01,
+          "priority": 1,
+          "window": [
+            76.8,
+            218.0
+          ],
+          "arrival_min": 95.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 49,
+          "node": 2471,
+          "weight_kg": 4.5,
+          "priority": 1,
+          "window": [
+            78.0,
+            221.8
+          ],
+          "arrival_min": 106.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 149,
+          "node": 2368,
+          "weight_kg": 2.24,
+          "priority": 1,
+          "window": [
+            112.7,
+            322.0
+          ],
+          "arrival_min": 113.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 81,
+          "node": 1318,
+          "weight_kg": 1.29,
+          "priority": 1,
+          "window": [
+            130.7,
+            367.2
+          ],
+          "arrival_min": 130.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 160,
+          "node": 2112,
+          "weight_kg": 1.13,
+          "priority": 1,
+          "window": [
+            138.1,
+            330.3
+          ],
+          "arrival_min": 142.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 193,
+          "node": 2362,
+          "weight_kg": 1.37,
+          "priority": 1,
+          "window": [
+            143.0,
+            301.9
+          ],
+          "arrival_min": 149.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 7,
+          "node": 1111,
+          "weight_kg": 2.51,
+          "priority": 1,
+          "window": [
+            148.2,
+            299.4
+          ],
+          "arrival_min": 162.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 179,
+          "node": 1977,
+          "weight_kg": 4.7,
+          "priority": 1,
+          "window": [
+            168.2,
+            354.2
+          ],
+          "arrival_min": 180.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 55,
+          "node": 2179,
+          "weight_kg": 2.82,
+          "priority": 1,
+          "window": [
+            182.0,
+            359.7
+          ],
+          "arrival_min": 187.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 91,
+          "node": 1211,
+          "weight_kg": 3.47,
+          "priority": 1,
+          "window": [
+            185.0,
+            317.2
+          ],
+          "arrival_min": 204.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 152,
+          "node": 1310,
+          "weight_kg": 1.95,
+          "priority": 1,
+          "window": [
+            192.1,
+            321.0
+          ],
+          "arrival_min": 210.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 187,
+          "node": 2365,
+          "weight_kg": 4.89,
+          "priority": 2,
+          "window": [
+            194.9,
+            281.4
+          ],
+          "arrival_min": 223.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 182,
+          "node": 958,
+          "weight_kg": 0.84,
+          "priority": 1,
+          "window": [
+            195.0,
+            428.1
+          ],
+          "arrival_min": 238.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 133,
+          "node": 1514,
+          "weight_kg": 2.89,
+          "priority": 1,
+          "window": [
+            205.0,
+            443.0
+          ],
+          "arrival_min": 247.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 170,
+          "node": 1714,
+          "weight_kg": 3.41,
+          "priority": 1,
+          "window": [
+            221.3,
+            343.9
+          ],
+          "arrival_min": 252.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 52,
+          "node": 2459,
+          "weight_kg": 8.59,
+          "priority": 1,
+          "window": [
+            225.6,
+            427.8
+          ],
+          "arrival_min": 262.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 56,
+          "node": 1915,
+          "weight_kg": 3.65,
+          "priority": 1,
+          "window": [
+            250.3,
+            419.5
+          ],
+          "arrival_min": 272.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 65,
+          "node": 2370,
+          "weight_kg": 4.76,
+          "priority": 3,
+          "window": [
+            279.8,
+            310.8
+          ],
+          "arrival_min": 279.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 15,
+          "node": 1881,
+          "weight_kg": 3.35,
+          "priority": 2,
+          "window": [
+            386.4,
+            456.8
+          ],
+          "arrival_min": 386.4,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 219.2,
+      "finish_min": 408.5,
+      "overtime_min": 0.0
+    },
+    {
+      "vehicle": 5,
+      "capacity_kg": 100.0,
+      "load_kg": 89.1,
+      "stops": [
+        {
+          "order_id": 130,
+          "node": 1357,
+          "weight_kg": 2.78,
+          "priority": 1,
+          "window": [
+            1.3,
+            166.7
+          ],
+          "arrival_min": 8.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 123,
+          "node": 1356,
+          "weight_kg": 2.75,
+          "priority": 1,
+          "window": [
+            3.9,
+            218.8
+          ],
+          "arrival_min": 13.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 97,
+          "node": 2257,
+          "weight_kg": 4.68,
+          "priority": 3,
+          "window": [
+            16.2,
+            75.0
+          ],
+          "arrival_min": 23.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 78,
+          "node": 956,
+          "weight_kg": 2.25,
+          "priority": 1,
+          "window": [
+            26.3,
+            257.9
+          ],
+          "arrival_min": 37.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 40,
+          "node": 2256,
+          "weight_kg": 4.34,
+          "priority": 1,
+          "window": [
+            37.0,
+            255.2
+          ],
+          "arrival_min": 50.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 145,
+          "node": 1205,
+          "weight_kg": 0.91,
+          "priority": 1,
+          "window": [
+            57.5,
+            256.5
+          ],
+          "arrival_min": 62.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 115,
+          "node": 1006,
+          "weight_kg": 1.19,
+          "priority": 1,
+          "window": [
+            62.4,
+            208.2
+          ],
+          "arrival_min": 68.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 21,
+          "node": 2256,
+          "weight_kg": 2.41,
+          "priority": 1,
+          "window": [
+            64.3,
+            202.2
+          ],
+          "arrival_min": 81.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 38,
+          "node": 2456,
+          "weight_kg": 8.43,
+          "priority": 1,
+          "window": [
+            81.1,
+            220.7
+          ],
+          "arrival_min": 87.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 153,
+          "node": 2058,
+          "weight_kg": 3.42,
+          "priority": 1,
+          "window": [
+            117.8,
+            314.5
+          ],
+          "arrival_min": 117.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 189,
+          "node": 1208,
+          "weight_kg": 4.91,
+          "priority": 1,
+          "window": [
+            144.1,
+            361.3
+          ],
+          "arrival_min": 144.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 132,
+          "node": 2356,
+          "weight_kg": 0.91,
+          "priority": 1,
+          "window": [
+            152.1,
+            294.8
+          ],
+          "arrival_min": 155.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 114,
+          "node": 2156,
+          "weight_kg": 4.42,
+          "priority": 1,
+          "window": [
+            182.5,
+            417.8
+          ],
+          "arrival_min": 182.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 198,
+          "node": 2306,
+          "weight_kg": 1.8,
+          "priority": 1,
+          "window": [
+            213.9,
+            436.3
+          ],
+          "arrival_min": 213.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 67,
+          "node": 1357,
+          "weight_kg": 2.91,
+          "priority": 1,
+          "window": [
+            231.9,
+            382.8
+          ],
+          "arrival_min": 231.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 180,
+          "node": 2056,
+          "weight_kg": 2.03,
+          "priority": 1,
+          "window": [
+            234.7,
+            373.1
+          ],
+          "arrival_min": 242.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 16,
+          "node": 2457,
+          "weight_kg": 3.11,
+          "priority": 1,
+          "window": [
+            237.6,
+            427.7
+          ],
+          "arrival_min": 251.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 177,
+          "node": 1159,
+          "weight_kg": 2.08,
+          "priority": 1,
+          "window": [
+            268.8,
+            438.4
+          ],
+          "arrival_min": 268.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 122,
+          "node": 1307,
+          "weight_kg": 3.93,
+          "priority": 1,
+          "window": [
+            279.9,
+            459.7
+          ],
+          "arrival_min": 279.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 11,
+          "node": 1257,
+          "weight_kg": 13.99,
+          "priority": 2,
+          "window": [
+            320.4,
+            431.7
+          ],
+          "arrival_min": 320.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 178,
+          "node": 2307,
+          "weight_kg": 5.38,
+          "priority": 3,
+          "window": [
+            327.8,
+            358.2
+          ],
+          "arrival_min": 332.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 59,
+          "node": 956,
+          "weight_kg": 10.47,
+          "priority": 3,
+          "window": [
+            373.3,
+            411.4
+          ],
+          "arrival_min": 373.3,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 140.5,
+      "finish_min": 382.3,
+      "overtime_min": 0.0
+    },
+    {
+      "vehicle": 6,
+      "capacity_kg": 100.0,
+      "load_kg": 98.19,
+      "stops": [
+        {
+          "order_id": 10,
+          "node": 2455,
+          "weight_kg": 0.55,
+          "priority": 2,
+          "window": [
+            1.7,
+            97.1
+          ],
+          "arrival_min": 14.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 107,
+          "node": 2454,
+          "weight_kg": 2.37,
+          "priority": 1,
+          "window": [
+            21.4,
+            245.1
+          ],
+          "arrival_min": 21.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 98,
+          "node": 2155,
+          "weight_kg": 6.91,
+          "priority": 1,
+          "window": [
+            39.3,
+            164.7
+          ],
+          "arrival_min": 39.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 89,
+          "node": 2403,
+          "weight_kg": 1.15,
+          "priority": 1,
+          "window": [
+            47.4,
+            212.2
+          ],
+          "arrival_min": 47.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 161,
+          "node": 2354,
+          "weight_kg": 1.51,
+          "priority": 1,
+          "window": [
+            51.3,
+            227.5
+          ],
+          "arrival_min": 52.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 181,
+          "node": 1655,
+          "weight_kg": 8.19,
+          "priority": 1,
+          "window": [
+            111.6,
+            269.1
+          ],
+          "arrival_min": 111.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 35,
+          "node": 1455,
+          "weight_kg": 5.18,
+          "priority": 2,
+          "window": [
+            118.4,
+            229.5
+          ],
+          "arrival_min": 118.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 166,
+          "node": 1103,
+          "weight_kg": 4.89,
+          "priority": 1,
+          "window": [
+            125.2,
+            348.4
+          ],
+          "arrival_min": 125.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 5,
+          "node": 1707,
+          "weight_kg": 7.69,
+          "priority": 1,
+          "window": [
+            131.3,
+            276.1
+          ],
+          "arrival_min": 136.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 139,
+          "node": 2455,
+          "weight_kg": 4.16,
+          "priority": 1,
+          "window": [
+            133.2,
+            340.6
+          ],
+          "arrival_min": 144.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 197,
+          "node": 2403,
+          "weight_kg": 2.29,
+          "priority": 2,
+          "window": [
+            134.0,
+            209.8
+          ],
+          "arrival_min": 149.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 22,
+          "node": 1754,
+          "weight_kg": 4.28,
+          "priority": 2,
+          "window": [
+            134.9,
+            238.9
+          ],
+          "arrival_min": 159.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 167,
+          "node": 2255,
+          "weight_kg": 5.69,
+          "priority": 1,
+          "window": [
+            177.0,
+            415.3
+          ],
+          "arrival_min": 177.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 141,
+          "node": 2455,
+          "weight_kg": 8.46,
+          "priority": 1,
+          "window": [
+            180.9,
+            395.3
+          ],
+          "arrival_min": 181.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 184,
+          "node": 1104,
+          "weight_kg": 2.45,
+          "priority": 3,
+          "window": [
+            203.4,
+            235.5
+          ],
+          "arrival_min": 203.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 137,
+          "node": 1505,
+          "weight_kg": 5.27,
+          "priority": 1,
+          "window": [
+            209.4,
+            423.3
+          ],
+          "arrival_min": 210.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 101,
+          "node": 2456,
+          "weight_kg": 8.99,
+          "priority": 1,
+          "window": [
+            226.8,
+            446.4
+          ],
+          "arrival_min": 226.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 14,
+          "node": 1655,
+          "weight_kg": 2.13,
+          "priority": 1,
+          "window": [
+            227.0,
+            432.0
+          ],
+          "arrival_min": 234.9,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 63,
+          "node": 2352,
+          "weight_kg": 1.12,
+          "priority": 1,
+          "window": [
+            232.4,
+            402.4
+          ],
+          "arrival_min": 244.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 92,
+          "node": 2456,
+          "weight_kg": 1.5,
+          "priority": 1,
+          "window": [
+            234.9,
+            399.3
+          ],
+          "arrival_min": 251.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 42,
+          "node": 2204,
+          "weight_kg": 12.1,
+          "priority": 1,
+          "window": [
+            285.5,
+            458.1
+          ],
+          "arrival_min": 285.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 41,
+          "node": 1305,
+          "weight_kg": 1.31,
+          "priority": 3,
+          "window": [
+            308.8,
+            357.5
+          ],
+          "arrival_min": 308.8,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 105.4,
+      "finish_min": 320.0,
+      "overtime_min": 0.0
+    },
+    {
+      "vehicle": 7,
+      "capacity_kg": 100.0,
+      "load_kg": 85.06,
+      "stops": [
+        {
+          "order_id": 150,
+          "node": 2452,
+          "weight_kg": 7.54,
+          "priority": 1,
+          "window": [
+            34.2,
+            251.6
+          ],
+          "arrival_min": 34.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 131,
+          "node": 2450,
+          "weight_kg": 0.56,
+          "priority": 3,
+          "window": [
+            36.1,
+            90.4
+          ],
+          "arrival_min": 41.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 70,
+          "node": 1500,
+          "weight_kg": 3.63,
+          "priority": 1,
+          "window": [
+            49.2,
+            286.3
+          ],
+          "arrival_min": 50.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 108,
+          "node": 2451,
+          "weight_kg": 7.36,
+          "priority": 1,
+          "window": [
+            53.9,
+            219.3
+          ],
+          "arrival_min": 61.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 33,
+          "node": 2450,
+          "weight_kg": 4.87,
+          "priority": 1,
+          "window": [
+            60.3,
+            228.9
+          ],
+          "arrival_min": 65.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 126,
+          "node": 1201,
+          "weight_kg": 3.05,
+          "priority": 1,
+          "window": [
+            67.4,
+            300.0
+          ],
+          "arrival_min": 78.8,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 176,
+          "node": 850,
+          "weight_kg": 0.95,
+          "priority": 1,
+          "window": [
+            80.5,
+            212.8
+          ],
+          "arrival_min": 84.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 154,
+          "node": 1403,
+          "weight_kg": 1.11,
+          "priority": 2,
+          "window": [
+            94.7,
+            170.3
+          ],
+          "arrival_min": 94.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 196,
+          "node": 2400,
+          "weight_kg": 2.26,
+          "priority": 1,
+          "window": [
+            124.5,
+            266.8
+          ],
+          "arrival_min": 124.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 75,
+          "node": 2350,
+          "weight_kg": 11.31,
+          "priority": 1,
+          "window": [
+            133.4,
+            365.7
+          ],
+          "arrival_min": 133.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 194,
+          "node": 1202,
+          "weight_kg": 3.77,
+          "priority": 1,
+          "window": [
+            165.4,
+            296.2
+          ],
+          "arrival_min": 165.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 18,
+          "node": 2200,
+          "weight_kg": 3.01,
+          "priority": 1,
+          "window": [
+            190.7,
+            338.5
+          ],
+          "arrival_min": 190.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 71,
+          "node": 1452,
+          "weight_kg": 2.71,
+          "priority": 1,
+          "window": [
+            193.3,
+            381.3
+          ],
+          "arrival_min": 200.0,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 1,
+          "node": 1203,
+          "weight_kg": 4.53,
+          "priority": 1,
+          "window": [
+            193.9,
+            366.5
+          ],
+          "arrival_min": 205.7,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 175,
+          "node": 2450,
+          "weight_kg": 10.36,
+          "priority": 1,
+          "window": [
+            206.2,
+            328.4
+          ],
+          "arrival_min": 219.2,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 128,
+          "node": 454,
+          "weight_kg": 6.15,
+          "priority": 1,
+          "window": [
+            208.9,
+            360.7
+          ],
+          "arrival_min": 237.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 48,
+          "node": 1204,
+          "weight_kg": 2.38,
+          "priority": 1,
+          "window": [
+            213.0,
+            348.1
+          ],
+          "arrival_min": 248.1,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 72,
+          "node": 1453,
+          "weight_kg": 2.48,
+          "priority": 1,
+          "window": [
+            213.5,
+            391.8
+          ],
+          "arrival_min": 255.6,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 46,
+          "node": 2451,
+          "weight_kg": 2.61,
+          "priority": 1,
+          "window": [
+            224.3,
+            380.6
+          ],
+          "arrival_min": 268.5,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 158,
+          "node": 1200,
+          "weight_kg": 1.43,
+          "priority": 1,
+          "window": [
+            244.9,
+            375.3
+          ],
+          "arrival_min": 280.4,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 192,
+          "node": 2050,
+          "weight_kg": 2.31,
+          "priority": 1,
+          "window": [
+            271.0,
+            456.6
+          ],
+          "arrival_min": 288.3,
+          "late_min": 0.0
+        },
+        {
+          "order_id": 165,
+          "node": 852,
+          "weight_kg": 0.68,
+          "priority": 2,
+          "window": [
+            381.7,
+            457.5
+          ],
+          "arrival_min": 381.7,
+          "late_min": 0.0
+        }
+      ],
+      "travel_min": 151.3,
+      "finish_min": 392.5,
+      "overtime_min": 0.0
+    }
+  ],
+  "rejected": [
+    {
+      "order_id": 8,
+      "priority": 1,
+      "weight_kg": 10.69,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 12,
+      "priority": 1,
+      "weight_kg": 17.1,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 13,
+      "priority": 1,
+      "weight_kg": 9.02,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 23,
+      "priority": 1,
+      "weight_kg": 8.77,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 25,
+      "priority": 1,
+      "weight_kg": 13.5,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 26,
+      "priority": 1,
+      "weight_kg": 7.21,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 34,
+      "priority": 1,
+      "weight_kg": 17.26,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 37,
+      "priority": 1,
+      "weight_kg": 14.97,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 62,
+      "priority": 1,
+      "weight_kg": 8.97,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 84,
+      "priority": 1,
+      "weight_kg": 11.17,
+      "reason": "not_admitted"
+    },
+    {
+      "order_id": 157,
+      "priority": 1,
+      "weight_kg": 20.37,
+      "reason": "not_admitted"
+    }
+  ]
+}

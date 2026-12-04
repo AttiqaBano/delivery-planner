@@ -1,0 +1,11 @@
+V,k,method,seconds
+2500,26,dijkstra,0.0919
+2500,26,dijkstra_full,0.0823
+2500,51,dijkstra,0.29
+2500,51,dijkstra_full,0.1888
+2500,101,dijkstra,0.3967
+2500,101,dijkstra_full,0.3352
+2500,201,dijkstra,0.5938
+2500,201,dijkstra_full,0.6391
+2500,401,dijkstra,1.2083
+2500,401,dijkstra_full,1.1499
